@@ -1,4 +1,4 @@
-# RGLAB 385.3.1 - Text File processing
+
 
 ## Application Features
 - Add Contacts - add a phone number and name to our contact list
